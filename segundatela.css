@@ -1,0 +1,215 @@
+body{
+    padding: 0px;
+    background: black;
+    
+}
+#conteinerSup{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+    flex-direction: row;
+    width:100%;
+    height: 40px;
+    overflow: hidden;
+    gap:25px;
+    margin-right: -3px;
+    margin-left: -1px;
+    margin-bottom: 2px;
+    background-color: rgb(0, 0, 0);
+}
+#conteinerSup h1{
+    font-size: 30px;
+    color: rgb(250, 246, 246);
+    text-align: center;
+    font-family: "Audiowide", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 24px;
+}
+#conteinderCent{
+    display: flex;
+    justify-content: flex-start;
+    padding: 20px 0 20px;
+    align-items: center;
+    margin-top: 25px;
+    flex-direction: column;
+    width:100%;
+    height: 600px;
+    border-radius: 10px;
+    margin-right: -3px;
+    margin-left: -1px;
+    background-color: white;
+    box-shadow: inset 0px 0px 10px 1px black;
+    gap: 30px;
+    overflow-y: auto;
+}
+#conteinderCent::-webkit-scrollbar {
+    display: none;
+}
+
+.BarraVerticalAtivi{
+    width: 5px;
+    height: 100%;
+    background-color: rgb(0, 0, 0);
+    border-radius: 10px;
+}
+.atividade1{
+    flex-shrink: 0;
+    width:90%;
+    height: 100px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-direction: row;
+    padding: 5px;
+    border-radius: 10px;
+    border: solid 1px rgba(0, 0, 0, 0.295);
+
+
+}
+.atividade1 h2{
+    font-size: 20px;
+    color: black;
+    text-align: center;
+    font-family: "Quicksand", sans-serif;
+}
+.atividade1 p{
+    font-size: 16px;
+    color: black;
+    text-align: center;
+    font-family: "Quicksand", sans-serif;
+}
+.atividade1 img{
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 36px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+    position: relative;
+}
+#barraNav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 93%;
+    height: 100px;
+    border:solid 1px rgba(0, 0, 0, 0.295);
+    background-color: rgb(0, 0, 0);
+    border-radius: 20px;
+    position: fixed;
+    bottom: 40px;
+    margin-left: 7px;
+    gap:15px;
+    box-shadow: 0px 0px 10px rgba(255, 254, 254, 0.5);
+}
+#barraNav img{
+    border-radius: 50%;
+    background-color: rgb(255, 255, 255);
+    padding: 10px;
+    margin:10px;
+    width: 40px;
+    height: 40px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+}
+#AdicionarTarefa img{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    margin:10px;
+    border-radius: 50%;
+    background-color: rgb(253, 251, 251);
+    border:solid 1px rgba(0, 0, 0, 0.295);
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+    
+}
+#modalAdd{
+    display: none;
+    position: fixed;
+    inset: 0;
+    justify-content: center;
+    align-items: center;
+    z-index: 20;
+}
+#modalAdd:target{
+    display: flex;
+}
+
+.fundoModal{
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.7);
+}
+.caixaModal{
+    position: relative;
+    width: 85%;
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 25px;
+    background-color: white;
+    border-radius: 20px;
+    margin: 0 20px;
+}
+.caixaModal h2{
+    margin: 0 0 10px;
+    font-family: "Quicksand", sans-serif;
+    font-size: 22px;
+    text-align: center;
+}
+.caixaModal label{
+    font-family: "Quicksand", sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+}
+.caixaModal input{
+    padding: 12px;
+    border: solid 1px rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+.botoesModal{
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+.botoesModal a,
+.botoesModal button{
+    flex: 1;
+    padding: 12px;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+}
+.atividade1{
+    flex-shrink: 0;
+    width:90%;
+    height: 100px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-direction: row;
+    padding: 5px;
+    border-radius: 10px;
+    border: solid 1px rgba(0, 0, 0, 0.295);
+    touch-action: pan-y;
+    user-select: none;
+}
+.btnCancelar{
+    background-color: rgb(230, 230, 230);
+    color: black;
+}
+.btnSalvar{
+    background-color: black;
+    color: white;
+}
